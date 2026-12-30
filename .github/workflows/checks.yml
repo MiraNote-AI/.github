@@ -16,7 +16,9 @@ on:
 
 jobs:
   checks:
-    runs-on: ubuntu-latest
+    # One CPU, 5 GB of memory, 15 minutes at most, and a third of the price
+    # of ubuntu-latest in a private repo. The checks take about 15 seconds.
+    runs-on: ubuntu-slim
     steps:
       - name: Checkout code under test
         uses: actions/checkout@v4
